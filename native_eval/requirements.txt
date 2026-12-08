@@ -1,0 +1,7 @@
+# Versions used on the training server (Python 3, CUDA GPU)
+torch==2.14.0
+transformers==5.17.0
+datasets==5.0.1
+seqeval==1.2.2
+scikit-learn==1.9.0
+numpy==2.5.3

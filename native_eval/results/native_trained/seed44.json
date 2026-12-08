@@ -1,0 +1,272 @@
+{
+  "model": "ai4bharat/IndicBERTv2-MLM-only",
+  "group": 2,
+  "task": "NER (PER/LOC/ORG, BIO)",
+  "settings": {
+    "epochs": 30,
+    "learning_rate": 5e-05,
+    "batch_size": 16,
+    "max_length": 128,
+    "optimizer": "AdamW (HF default), linear decay, no warmup",
+    "weight_decay": 0.0,
+    "fp16": true,
+    "seed": 44,
+    "val_split": "10% of native train, stratified by has-entity, split_seed=42",
+    "model_selection": "best val entity-F1 over epochs (test never used)"
+  },
+  "counts": {
+    "train": {
+      "tags": {
+        "B-LOC": 93,
+        "B-ORG": 77,
+        "B-PER": 286,
+        "I-LOC": 6,
+        "I-ORG": 36,
+        "I-PER": 90,
+        "O": 11373
+      },
+      "entities": {
+        "PER": 286,
+        "ORG": 77,
+        "LOC": 93
+      },
+      "sentences": 810,
+      "sentences_with_entity": 326
+    },
+    "val": {
+      "tags": {
+        "B-LOC": 9,
+        "B-ORG": 4,
+        "B-PER": 38,
+        "I-LOC": 2,
+        "I-ORG": 3,
+        "I-PER": 8,
+        "O": 1327
+      },
+      "entities": {
+        "PER": 38,
+        "ORG": 4,
+        "LOC": 9
+      },
+      "sentences": 90,
+      "sentences_with_entity": 36
+    },
+    "test": {
+      "tags": {
+        "B-LOC": 185,
+        "B-ORG": 138,
+        "B-PER": 204,
+        "I-LOC": 63,
+        "I-ORG": 126,
+        "I-PER": 102,
+        "O": 5684
+      },
+      "entities": {
+        "ORG": 138,
+        "PER": 204,
+        "LOC": 185
+      },
+      "sentences": 450,
+      "sentences_with_entity": 268
+    }
+  },
+  "train_minutes": 1.6,
+  "train_loss": 0.0333,
+  "val_curve": [
+    {
+      "epoch": 1.0,
+      "val_f1": 0.0
+    },
+    {
+      "epoch": 2.0,
+      "val_f1": 45.71
+    },
+    {
+      "epoch": 3.0,
+      "val_f1": 56.0
+    },
+    {
+      "epoch": 4.0,
+      "val_f1": 60.67
+    },
+    {
+      "epoch": 5.0,
+      "val_f1": 57.14
+    },
+    {
+      "epoch": 6.0,
+      "val_f1": 56.82
+    },
+    {
+      "epoch": 7.0,
+      "val_f1": 62.14
+    },
+    {
+      "epoch": 8.0,
+      "val_f1": 60.22
+    },
+    {
+      "epoch": 9.0,
+      "val_f1": 57.14
+    },
+    {
+      "epoch": 10.0,
+      "val_f1": 60.0
+    },
+    {
+      "epoch": 11.0,
+      "val_f1": 59.34
+    },
+    {
+      "epoch": 12.0,
+      "val_f1": 59.18
+    },
+    {
+      "epoch": 13.0,
+      "val_f1": 63.16
+    },
+    {
+      "epoch": 14.0,
+      "val_f1": 63.92
+    },
+    {
+      "epoch": 15.0,
+      "val_f1": 63.92
+    },
+    {
+      "epoch": 16.0,
+      "val_f1": 64.58
+    },
+    {
+      "epoch": 17.0,
+      "val_f1": 65.26
+    },
+    {
+      "epoch": 18.0,
+      "val_f1": 63.16
+    },
+    {
+      "epoch": 19.0,
+      "val_f1": 64.52
+    },
+    {
+      "epoch": 20.0,
+      "val_f1": 61.86
+    },
+    {
+      "epoch": 21.0,
+      "val_f1": 66.67
+    },
+    {
+      "epoch": 22.0,
+      "val_f1": 65.26
+    },
+    {
+      "epoch": 23.0,
+      "val_f1": 63.83
+    },
+    {
+      "epoch": 24.0,
+      "val_f1": 65.26
+    },
+    {
+      "epoch": 25.0,
+      "val_f1": 65.96
+    },
+    {
+      "epoch": 26.0,
+      "val_f1": 65.96
+    },
+    {
+      "epoch": 27.0,
+      "val_f1": 65.96
+    },
+    {
+      "epoch": 28.0,
+      "val_f1": 65.96
+    },
+    {
+      "epoch": 29.0,
+      "val_f1": 65.96
+    },
+    {
+      "epoch": 30.0,
+      "val_f1": 65.96
+    }
+  ],
+  "best_epoch": {
+    "epoch": 21.0,
+    "val_f1": 66.67
+  },
+  "val": {
+    "P": 73.81,
+    "R": 60.78,
+    "F1": 66.67,
+    "n_gold": 51,
+    "per_type_F1": {
+      "PER": 71.43,
+      "LOC": 61.54,
+      "ORG": 40.0
+    },
+    "support": {
+      "PER": 38,
+      "LOC": 9,
+      "ORG": 4
+    }
+  },
+  "test": {
+    "P": 56.48,
+    "R": 46.3,
+    "F1": 50.89,
+    "n_gold": 527,
+    "per_type_F1": {
+      "PER": 47.51,
+      "LOC": 63.19,
+      "ORG": 39.56
+    },
+    "support": {
+      "PER": 204,
+      "LOC": 185,
+      "ORG": 138
+    },
+    "F1_95CI": [
+      45.73,
+      56.03
+    ],
+    "truncated_sentences": 0
+  },
+  "test[indiccorp_v2]": {
+    "P": 57.41,
+    "R": 44.38,
+    "F1": 50.06,
+    "n_gold": 480,
+    "per_type_F1": {
+      "PER": 48.23,
+      "LOC": 62.5,
+      "ORG": 36.14
+    },
+    "support": {
+      "PER": 180,
+      "LOC": 171,
+      "ORG": 129
+    },
+    "sentences": 349
+  },
+  "test[youtube]": {
+    "P": 50.82,
+    "R": 65.96,
+    "F1": 57.41,
+    "n_gold": 47,
+    "per_type_F1": {
+      "PER": 44.07,
+      "LOC": 72.0,
+      "ORG": 75.0
+    },
+    "support": {
+      "PER": 24,
+      "LOC": 14,
+      "ORG": 9
+    },
+    "sentences": 101
+  }
+}

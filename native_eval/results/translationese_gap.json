@@ -1,0 +1,113 @@
+{
+  "checkpoint": "odia_ner_model_lr2e-5_ep10_bs32/checkpoint-55350",
+  "max_length": 128,
+  "naamapadam_test": {
+    "P": 43.54,
+    "R": 38.55,
+    "F1": 40.89,
+    "n_gold": 926,
+    "per_type_F1": {
+      "PER": 38.45,
+      "LOC": 55.06,
+      "ORG": 28.57
+    },
+    "support": {
+      "PER": 431,
+      "LOC": 266,
+      "ORG": 229
+    },
+    "sentences": 994,
+    "truncated_sentences": 2,
+    "F1_95CI": [
+      36.66,
+      45.09
+    ]
+  },
+  "native_test": {
+    "P": 19.35,
+    "R": 5.69,
+    "F1": 8.8,
+    "n_gold": 527,
+    "per_type_F1": {
+      "PER": 0.0,
+      "LOC": 16.6,
+      "ORG": 10.99
+    },
+    "support": {
+      "PER": 204,
+      "LOC": 185,
+      "ORG": 138
+    },
+    "sentences": 450,
+    "truncated_sentences": 0,
+    "F1_95CI": [
+      4.46,
+      13.84
+    ]
+  },
+  "native_test[indiccorp_v2]": {
+    "P": 23.73,
+    "R": 5.83,
+    "F1": 9.36,
+    "n_gold": 480,
+    "per_type_F1": {
+      "PER": 0.0,
+      "LOC": 17.94,
+      "ORG": 9.52
+    },
+    "support": {
+      "PER": 180,
+      "LOC": 171,
+      "ORG": 129
+    },
+    "sentences": 349
+  },
+  "native_test[youtube]": {
+    "P": 5.41,
+    "R": 4.26,
+    "F1": 4.76,
+    "n_gold": 47,
+    "per_type_F1": {
+      "PER": 0.0,
+      "LOC": 0.0,
+      "ORG": 28.57
+    },
+    "support": {
+      "PER": 24,
+      "LOC": 14,
+      "ORG": 9
+    },
+    "sentences": 101
+  },
+  "gap": {
+    "abs_F1_points": 32.09,
+    "relative_pct": 78.5,
+    "95CI": [
+      25.66,
+      38.43
+    ],
+    "per_type_drop": {
+      "PER": 38.45,
+      "LOC": 38.46,
+      "ORG": 17.58
+    }
+  },
+  "native_test_counts": {
+    "tags": {
+      "B-LOC": 185,
+      "B-ORG": 138,
+      "B-PER": 204,
+      "I-LOC": 63,
+      "I-ORG": 126,
+      "I-PER": 102,
+      "O": 5684
+    },
+    "entities": {
+      "ORG": 138,
+      "PER": 204,
+      "LOC": 185
+    },
+    "sentences": 450,
+    "sentences_with_entity": 268
+  }
+}
